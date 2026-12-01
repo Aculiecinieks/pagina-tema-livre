@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pé na Estrada</title>
+    <meta name="description" content="Clube de corrida de rua com treinos para iniciantes e calculadora de ritmo, velocidade e calorias.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="#">Pé na Estrada</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#calculadora">Calculadora</a></li>
+                <li><a href="#treinos">Treinos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-texto">
+                <h1>Corra mais longe, um passo de cada vez</h1>
+                <p>O Pé na Estrada é um clube de corrida de rua para quem está começando e para quem já não larga o tênis. A gente treina junto, sem pressa e sem pressão.</p>
+                <a class="botao" href="#calculadora">Calcular meu treino</a>
+            </div>
+            <img src="img/corrida.svg" alt="Ilustração de uma pista de corrida ao amanhecer com dois corredores">
+        </section>
+        <section id="sobre" class="secao sobre">
+            <div>
+                <h2>Um clube para todo mundo</h2>
+                <p>Os encontros acontecem três vezes por semana em uma pista pública do bairro. Cada treino tem aquecimento, uma parte principal e uma volta calma para conversar.</p>
+                <p>Não é preciso ter experiência. Basta levar água, usar um tênis confortável e aparecer no horário combinado.</p>
+                <ul class="lista">
+                    <li>Treinos para iniciantes e para quem já corre</li>
+                    <li>Grupos separados por ritmo</li>
+                    <li>Orientação básica de aquecimento e alongamento</li>
+                    <li>Encontros gratuitos durante todo o ano</li>
+                </ul>
+            </div>
+            <img src="img/treino.svg" alt="Ilustração de um cronômetro de treino">
+        </section>
+        <section id="calculadora" class="secao">
+            <div class="calculadora">
+                <h2>Calculadora de treino</h2>
+                <p>Informe a distância, o tempo e o seu peso. A página mostra o ritmo médio, a velocidade e uma estimativa de calorias.</p>
+                <form id="form-treino" novalidate>
+                    <div class="formulario">
+                        <div class="campo">
+                            <label for="distancia">Distância (km)</label>
+                            <input type="number" id="distancia" name="distancia" min="1" max="42" step="0.1" required>
+                        </div>
+                        <div class="campo">
+                            <label for="tempo">Tempo (minutos)</label>
+                            <input type="number" id="tempo" name="tempo" min="5" max="600" step="1" required>
+                        </div>
+                        <div class="campo">
+                            <label for="peso">Peso (kg)</label>
+                            <input type="number" id="peso" name="peso" min="30" max="200" step="0.1" required>
+                        </div>
+                        <button class="botao" type="submit">Calcular</button>
+                    </div>
+                </form>
+                <p id="erro" class="erro" role="alert" hidden></p>
+                <div id="resultado" class="resultado" aria-live="polite" hidden>
+                    <h3>Resultado do treino</h3>
+                    <p>Ritmo médio: <strong id="ritmo"></strong></p>
+                    <p>Velocidade média: <strong id="velocidade"></strong></p>
+                    <p>Calorias estimadas: <strong id="calorias"></strong></p>
+                </div>
+            </div>
+        </section>
+        <section id="treinos" class="secao">
+            <h2>Treinos da semana</h2>
+            <p>Os horários podem mudar em feriados. O ponto de encontro é sempre na entrada da pista.</p>
+            <ol class="lista">
+                <li>Terça, 19h: treino leve de 3 km</li>
+                <li>Quinta, 19h: intervalado curto</li>
+                <li>Sábado, 7h: corrida longa no parque</li>
+            </ol>
+        </section>
+    </main>
+    <footer>
+        <p>Pé na Estrada 2026</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
